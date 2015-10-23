@@ -1,4 +1,4 @@
-# **Welcome to the wiki of the project for SE Design 2015 One!!!**
+# **Welcome to the wiki**
 
 ## Topics
 
