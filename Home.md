@@ -9,7 +9,7 @@
 
 ## Students' Projects
 
-* [Team1] [LPers](https://github.com/AngelZyj/CourseDesign/wiki/Music-box)
+* [Team1] [睡吧](https://github.com/littlee/shuiba/wiki)
 * [Team2] [2356](https://github.com/2356/jump-chicken/wiki/Wiki-Template)
 * [Team3] [Home-Station](https://github.com/Rongqiao-Jiang/Home-Station/wiki)
 * [Team4] [马克图伯](https://github.com/SixOneNine/poki/wiki)
